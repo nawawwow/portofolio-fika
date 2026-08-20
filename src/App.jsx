@@ -214,7 +214,7 @@ function App() {
             <span>02</span>
             <div className="skill-info">
               <h3>Tools & Platforms</h3>
-              <span className="skill-tech">Git/GitHub, Postman, Trello, Microsoft Office</span>
+              <span className="skill-tech">VS Code, PyCharm, Git/GitHub, Postman, Trello, MS Office</span>
             </div>
 
           </div>
@@ -254,11 +254,15 @@ function App() {
               <h3>Department of Communication and Informatics, Pekalongan Regency</h3>
               <p>Internship – E-Government Implementation Division</p>
               
-              <small style={{ display: 'block', marginTop: '10px', marginBottom: '15px', lineHeight: '1.7' }}>
-                <strong>About the Institution:</strong> Dinkominfo Pekalongan Regency is the central agency responsible for managing the governance of the Electronic-Based Government System (SPBE), information technology infrastructure, and the development of regional applications.
+              {/* Deskripsi Instansi yang Baru */}
+              <small style={{ display: 'block', marginTop: '15px', marginBottom: '15px', lineHeight: '1.7' }}>
+                <strong>About the Institution:</strong> Dinas Komunikasi dan Informatika (Dinkominfo) Kabupaten Pekalongan is a regional government agency responsible for managing information and communication technology, Electronic-Based Government System (SPBE) governance, digital infrastructure, cybersecurity, public information services, and the development and management of regional digital applications. The institution supports the digital transformation of the Pekalongan Regency Government by providing reliable technology infrastructure and integrated digital services to improve the efficiency, security, transparency, and quality of public services.
               </small>
               
-              <ul className="timeline-bullets">
+              {/* Label Kontribusi */}
+              <strong style={{ fontSize: '0.75rem', color: 'var(--gray)' }}>Contributions:</strong>
+              
+              <ul className="timeline-bullets" style={{ marginTop: '5px' }}>
                 <li>Analyzed vulnerabilities within the SPBE security architecture to proactively identify early-stage security gaps.</li>
                 <li>Evaluated the security compliance of IT infrastructure and regional applications based on SNI ISO/IEC 27001:2022 standards and OWASP guidelines.</li>
                 <li>Formulated strategic risk mitigation recommendations, including the proposed implementation of penetration testing and a centralized monitoring system (SIEM).</li>
