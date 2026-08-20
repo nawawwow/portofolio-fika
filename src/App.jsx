@@ -85,7 +85,7 @@ function App() {
         </div>
       </div>
 
-      {/* ================= ABOUT ================= */}
+    {/* ================= ABOUT ================= */}
       <section className="section about" id="about">
         <div className="section-heading" data-aos="fade-right">
           <span>02 — ABOUT ME</span>
@@ -95,10 +95,10 @@ function App() {
         <div className="about-content">
           <div className="about-text" data-aos="fade-right" data-aos-delay="100">
             <p>
-              Informatics Engineering fresh graduate with a 3.89 GPA, possessing a strong interest in web application development, requirements analysis, database management, and technology-based solution design. Experienced in building web platforms using Django and Python, and proficient in utilizing SQL, HTML, CSS, and JavaScript throughout the application development process.
+              Informatics Engineering fresh graduate with a 3.89 GPA and experience in full-stack web development through academic and internship projects. Familiar with Django and Python, along with SQL, HTML, CSS, and JavaScript for developing web applications.
             </p>
             <p>
-              Equipped with strong analytical and problem-solving skills, detail-oriented, adaptable, and highly collaborative. Committed to continuously improving technical skills, learning new technologies, and delivering functional and impactful digital solutions.
+              Have experience in database management, application development, and software documentation. Adaptable, detail-oriented, and willing to learn new technologies and improve technical skills.
             </p>
             
             <a href="/CV_Fika_Qoshdina.pdf" download className="cv-button">
@@ -107,7 +107,6 @@ function App() {
           </div>
         </div>
       </section>
-
       {/* ================= WORK ================= */}
       <section className="section work" id="work">
         <div className="section-heading" data-aos="fade-up">
@@ -127,8 +126,7 @@ function App() {
             <h3>Bimbaka</h3>
             <span className="project-type">EDUCATIONAL WEB PLATFORM (THESIS)</span>
             <p>
-              Developed an interactive mathematics learning platform end-to-end. This system integrates a Machine Learning model (Decision Tree) to provide adaptive learning material recommendations, complete with interactive modules, quizzes, and an evaluation monitoring dashboard for teachers.
-            </p>
+                  Developed an interactive mathematics learning platform using Django. The system integrates a Decision Tree Machine Learning model to provide learning material recommendations, along with interactive modules, quizzes, and a teacher dashboard for monitoring student learning outcomes            </p>
             <div className="tags">
               <span>Python</span>
               <span>Django</span>
@@ -263,9 +261,9 @@ function App() {
               <strong style={{ fontSize: '0.75rem', color: 'var(--gray)' }}>Contributions:</strong>
               
               <ul className="timeline-bullets" style={{ marginTop: '5px' }}>
-                <li>Analyzed vulnerabilities within the SPBE security architecture to proactively identify early-stage security gaps.</li>
-                <li>Evaluated the security compliance of IT infrastructure and regional applications based on SNI ISO/IEC 27001:2022 standards and OWASP guidelines.</li>
-                <li>Formulated strategic risk mitigation recommendations, including the proposed implementation of penetration testing and a centralized monitoring system (SIEM).</li>
+                <li>Analyzed the SPBE security architecture by comparing existing implementations with national and international standards.</li>
+                <li>Conducted a comparative study of cybersecurity testing standards and methods, including OWASP, NIST, PTES, and ISO/IEC 27001:2022.</li>
+                <li>Prepared a gap analysis and strategic recommendations as a reference for risk mitigation and improving SPBE system security.</li>
               </ul>
             </div>
           </div>
