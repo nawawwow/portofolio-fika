@@ -1,6 +1,6 @@
 :root {
   /* ================================
-     PALET WARNA BARU (CLAIRE EDITORIAL)
+     COLOR PALETTE
   ================================ */
   --mother-earth: #513229;
   --lucky-dice: #f4f1e2;
@@ -9,7 +9,7 @@
   --walking-vinnie: #d7d4b1;
 
   /* ================================
-     MAPPING KE VARIABEL CSS
+     CSS VARIABLES
   ================================ */
   --cream: var(--lucky-dice); 
   --green: var(--mother-earth); 
@@ -59,13 +59,14 @@ a {
   margin: 0 auto;
   background: var(--cream);
   overflow: hidden;
+  position: relative;
 }
 
 .navbar {
-  position: absolute;
+  position: fixed;
   top: 0;
   left: 50%;
-  z-index: 20;
+  z-index: 999;
   width: 100%;
   max-width: 1120px;
   transform: translateX(-50%);
@@ -74,6 +75,11 @@ a {
   justify-content: space-between;
   padding: 24px 38px;
   color: var(--black);
+  background: rgba(244, 241, 226, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(81, 50, 41, 0.1);
+  transition: padding 0.3s ease, background 0.3s ease;
 }
 
 .nav-logo {
@@ -86,6 +92,7 @@ a {
   border-radius: 50%;
   font-size: 0.65rem;
   font-weight: 800;
+  background: transparent;
 }
 
 .nav-links {
@@ -97,11 +104,12 @@ a {
 }
 
 .nav-links a {
-  transition: opacity 0.2s ease;
+  transition: opacity 0.2s ease, color 0.2s ease;
 }
 
 .nav-links a:hover {
   opacity: 0.5;
+  color: var(--green);
 }
 
 /* ================================
@@ -110,7 +118,7 @@ a {
 .hero {
   position: relative;
   min-height: 900px;
-  padding: 100px 7% 80px;
+  padding: 140px 7% 80px; 
   background: var(--cream);
 }
 
@@ -135,7 +143,6 @@ a {
   text-align: center;
 }
 
-/* Kunci Animasi Melayang untuk Foto */
 @keyframes float {
   0% { transform: translateY(0px); }
   50% { transform: translateY(-15px); }
@@ -152,7 +159,6 @@ a {
   overflow: hidden;
   background: var(--something-blue); 
   border-radius: 8px;
-  /* Menerapkan animasi melayang */
   animation: float 6s ease-in-out infinite;
   box-shadow: 0 20px 40px rgba(81, 50, 41, 0.15); 
 }
@@ -210,7 +216,7 @@ a {
 }
 
 /* ================================
-   MARQUEE (RUNNING TEXT)
+   MARQUEE
 ================================ */
 .marquee {
   background: var(--green);
@@ -285,46 +291,15 @@ a {
 }
 
 .about-content {
-  display: grid;
-  grid-template-columns: 1.5fr 1fr;
-  gap: 80px;
+  display: block;
 }
 
 .about-text p {
-  max-width: 600px;
+  max-width: 800px; 
   margin-bottom: 20px;
   color: var(--gray);
   font-size: 0.9rem;
   line-height: 1.8;
-}
-
-.about-stats {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  align-items: end;
-  gap: 20px;
-}
-
-.stat {
-  border-top: 1px solid var(--line);
-  padding-top: 12px;
-}
-
-.stat strong {
-  display: block;
-  color: var(--black);
-  font-size: 2rem;
-  font-weight: 800;
-}
-
-.stat span {
-  display: block;
-  margin-top: 4px;
-  color: var(--gray);
-  font-size: 0.5rem;
-  font-weight: 700;
-  line-height: 1.2;
-  text-transform: uppercase;
 }
 
 /* ================================
@@ -341,7 +316,7 @@ a {
   gap: 55px;
   align-items: center;
   margin-bottom: 100px;
-  transition: transform 0.4s ease; /* Transisi untuk kotak project */
+  transition: transform 0.4s ease;
 }
 
 .featured-project.reverse {
@@ -356,7 +331,6 @@ a {
   order: 1;
 }
 
-/* Efek angkat saat project di-hover */
 .featured-project:hover {
   transform: translateY(-10px);
 }
@@ -380,7 +354,6 @@ a {
   transition: object-position 4s ease-in-out; 
 }
 
-/* Efek zoom saat project di-hover */
 .featured-project:hover .project-image {
   transform: scale(1.02);
   box-shadow: 0 15px 40px rgba(81, 50, 41, 0.2);
@@ -442,9 +415,6 @@ a {
   font-weight: 700;
 }
 
-/* ================================
-   PROJECT LINK BUTTON
-================================ */
 .project-link {
   display: inline-block;
   margin-top: 20px;
@@ -505,10 +475,32 @@ a {
 .skill-row small {
   font-size: 1rem;
   text-align: right;
+  color: var(--gray);
+  opacity: 0.5;
+  transition: opacity 0.3s ease;
+}
+
+.skill-row:hover small {
+  opacity: 1;
+  color: var(--green);
+}
+
+.skill-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.skill-tech {
+  color: var(--gray);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
 }
 
 /* ================================
-   EDUCATION
+   TIMELINE (EXPERIENCE & EDUCATION)
 ================================ */
 .education {
   background: var(--cream);
@@ -550,6 +542,20 @@ a {
 .timeline-item small {
   display: block;
   max-width: 600px;
+  color: var(--gray);
+  font-size: 0.75rem;
+  line-height: 1.7;
+}
+
+.timeline-bullets {
+  margin-top: 10px;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.timeline-bullets li {
   color: var(--gray);
   font-size: 0.75rem;
   line-height: 1.7;
@@ -611,8 +617,39 @@ a {
   transform: translateY(-3px);
 }
 
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 20px;
+}
+
 /* ================================
-   FOOTER NAME
+   BUTTONS
+================================ */
+.cv-button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 24px;
+  border: 1px solid var(--black);
+  border-radius: 25px;
+  color: var(--black);
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.cv-button:hover {
+  background: var(--black);
+  color: var(--cream);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(81, 50, 41, 0.15);
+}
+
+/* ================================
+   FOOTER
 ================================ */
 .footer-name {
   margin-top: 130px;
@@ -635,146 +672,7 @@ a {
 }
 
 /* ================================
-   TABLET RESPONSIVE
-================================ */
-@media (max-width: 768px) {
-  .navbar {
-    padding: 20px;
-  }
-  .nav-links {
-    gap: 12px;
-    font-size: 0.55rem;
-  }
-  .hero {
-    min-height: auto;
-    padding: 90px 5% 70px;
-  }
-  .hero h1 {
-    font-size: 23vw;
-    letter-spacing: -5px;
-  }
-  .hero-photo {
-    width: 92%;
-    height: 470px;
-  }
-  .section {
-    padding: 75px 6%;
-  }
-  .about-content {
-    grid-template-columns: 1fr;
-    gap: 50px;
-  }
-  .about-stats {
-    max-width: 500px;
-  }
-  .featured-project,
-  .featured-project.reverse {
-    grid-template-columns: 1fr;
-    gap: 30px;
-    margin-bottom: 80px;
-  }
-  .featured-project.reverse .project-image,
-  .featured-project.reverse .project-info {
-    order: initial;
-  }
-  .timeline-item {
-    grid-template-columns: 100px 1fr;
-    gap: 20px;
-  }
-  .contact {
-    padding: 80px 6% 25px;
-  }
-  .footer-name {
-    letter-spacing: -5px;
-  }
-}
-
-/* ================================
-   MOBILE RESPONSIVE
-================================ */
-@media (max-width: 480px) {
-  .nav-links a:nth-child(3) {
-    display: none;
-  }
-  .hero {
-    padding-top: 85px;
-  }
-  .hero-top {
-    font-size: 0.5rem;
-  }
-  .hero h1 {
-    font-size: 24vw;
-    margin-bottom: -2px;
-  }
-  .hero-photo {
-    width: 100%;
-    height: 400px;
-  }
-  .hero-caption {
-    top: 15px;
-    left: 15px;
-  }
-  .hero-year {
-    top: 15px;
-    right: 15px;
-  }
-  .about-stats {
-    gap: 15px;
-  }
-  .stat strong {
-    font-size: 1.6rem;
-  }
-  .stat span {
-    font-size: 0.45rem;
-  }
-  .project-info h3 {
-    font-size: 2.3rem;
-  }
-  .skill-row {
-    grid-template-columns: 30px 1fr 20px;
-    gap: 10px;
-  }
-  .timeline-item {
-    grid-template-columns: 1fr;
-    gap: 10px;
-  }
-  .contact h2 {
-    font-size: 4rem;
-    letter-spacing: -3px;
-  }
-  .footer-name {
-    font-size: 23vw;
-    letter-spacing: -4px;
-  }
-  .footer-bottom {
-    flex-direction: column;
-    gap: 8px;
-  }
-}
-
-/* ================================
-   CUSTOM SCROLLBAR
-================================ */
-::-webkit-scrollbar {
-  width: 12px;
-}
-
-::-webkit-scrollbar-track {
-  background: var(--cream); 
-}
-
-::-webkit-scrollbar-thumb {
-  background: var(--line); 
-  border-radius: 10px;
-  border: 3px solid var(--cream); 
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: var(--green); 
-}
-
-/* ================================
-   CERTIFICATION IMAGES
+   CERTIFICATIONS
 ================================ */
 .timeline-content {
   display: flex;
@@ -795,17 +693,16 @@ a {
   box-shadow: 0 10px 25px rgba(81, 50, 41, 0.15);
 }
 
-/* Ukuran khusus untuk Badge (Kecil & Proporsional) */
 .cert-img.badge {
   height: 130px; 
   width: auto;
   box-shadow: none; 
 }
+
 .cert-img.badge:hover {
   box-shadow: none;
 }
 
-/* Ukuran khusus untuk Sertifikat (Persegi Panjang) */
 .cert-img.certificate {
   width: 100%;
   max-width: 250px;
@@ -813,24 +710,18 @@ a {
   border: 1px solid var(--line);
 }
 
-/* ================================
-   3D FLIP CERTIFICATE CONTAINER (DIPERBESAR)
-================================ */
-
-/* 1. Format Landscape (Untuk EPrT) - Ditingkatkan lebarnya */
 .cert-flip-container.landscape {
   width: 100%;
-  max-width: 550px; /* Dulu 320px, sekarang kita perbesar jadi 550px */
+  max-width: 550px; 
   aspect-ratio: 1.414 / 1; 
   perspective: 1000px;
   cursor: pointer;
   margin-top: 20px;
 }
 
-/* 2. Format Portrait / Berdiri (Untuk SoftUni) - Ditingkatkan lebarnya */
 .cert-flip-container.portrait {
   width: 100%;
-  max-width: 380px; /* Dulu 220px, sekarang kita perbesar jadi 380px */
+  max-width: 380px; 
   aspect-ratio: 1 / 1.414; 
   perspective: 1000px;
   cursor: pointer;
@@ -877,4 +768,153 @@ a {
   height: 100%;
   object-fit: contain; 
   box-shadow: none;
+}
+
+.cert-single-container {
+  width: 100%;
+  max-width: 550px; 
+  aspect-ratio: 1.414 / 1; 
+  margin-top: 20px;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background-color: #fff;
+  box-shadow: 0 5px 15px rgba(81, 50, 41, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.cert-single-container:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(81, 50, 41, 0.15);
+}
+
+.cert-single-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 20px;
+  }
+  .nav-links {
+    gap: 12px;
+    font-size: 0.55rem;
+  }
+  .hero {
+    min-height: auto;
+    padding: 90px 5% 70px;
+  }
+  .hero h1 {
+    font-size: 23vw;
+    letter-spacing: -5px;
+  }
+  .hero-photo {
+    width: 92%;
+    height: 470px;
+  }
+  .section {
+    padding: 75px 6%;
+  }
+  .about-content {
+    display: block;
+  }
+  .featured-project,
+  .featured-project.reverse {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-bottom: 80px;
+  }
+  .featured-project.reverse .project-image,
+  .featured-project.reverse .project-info {
+    order: initial;
+  }
+  .timeline-item {
+    grid-template-columns: 100px 1fr;
+    gap: 20px;
+  }
+  .contact {
+    padding: 80px 6% 25px;
+  }
+  .footer-name {
+    letter-spacing: -5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-links a:nth-child(3) {
+    display: none;
+  }
+  .hero {
+    padding-top: 85px;
+  }
+  .hero-top {
+    font-size: 0.5rem;
+  }
+  .hero h1 {
+    font-size: 24vw;
+    margin-bottom: -2px;
+  }
+  .hero-photo {
+    width: 100%;
+    height: 400px;
+  }
+  .hero-caption {
+    top: 15px;
+    left: 15px;
+  }
+  .hero-year {
+    top: 15px;
+    right: 15px;
+  }
+  .project-info h3 {
+    font-size: 2.3rem;
+  }
+  .skill-row {
+    grid-template-columns: 30px 1fr 20px;
+    gap: 10px;
+  }
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .contact h2 {
+    font-size: 4rem;
+    letter-spacing: -3px;
+  }
+  .footer-name {
+    font-size: 23vw;
+    letter-spacing: -4px;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+/* ================================
+   CUSTOM SCROLLBAR
+================================ */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--cream); 
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--line); 
+  border-radius: 10px;
+  border: 3px solid var(--cream); 
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--green); 
 }
