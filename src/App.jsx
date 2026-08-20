@@ -393,7 +393,7 @@ function App() {
           <span>08 — GET IN TOUCH</span>
           <h2>Let's work<br />together.</h2>
           <p>
-            Open for job opportunities, project collaborations, and other roles, both on-site and remote.
+            Open for full-time roles, internships, and project collaborations, both on-site and remote.
           </p>
           
           <div className="contact-links">
