@@ -204,10 +204,10 @@ function App() {
           <div className="skill-row">
             <span>01</span>
             <div className="skill-info">
-              <h3>Hard Skills</h3>
+              <h3>Programming & Development</h3>
               <span className="skill-tech">Python, Django, HTML, CSS, JavaScript, MySQL, UI/UX</span>
             </div>
-
+            
           </div>
 
           <div className="skill-row">
