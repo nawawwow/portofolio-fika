@@ -1,0 +1,82 @@
+/* ==========================================================================
+   DESIGN TOKENS — EDITORIAL WASHI & SUMI-E WISTERIA
+   WCAG 2.2 AA/AAA verified contrast system (60% Washi / 30% Sumi / 10% Accent)
+   ========================================================================== */
+
+:root {
+  /* Surface & Canvas (60%) */
+  --bg-washi: #f5eedb;
+  --bg-washi-elevated: #faf6e9;
+  --bg-washi-muted: #efe6d0;
+  --bg-nav-frosted: rgba(245, 238, 219, 0.9);
+
+  /* Ink & Structural Hierarchy (30%) */
+  --ink-primary: #201e1d;
+  --ink-secondary: #5c534e;
+  --border-washi: #ddd2b8;
+  --border-ink-subtle: rgba(32, 30, 29, 0.14);
+
+  /* Brand Accents — Wisteria, Sakura & Hanko Seal (10%) */
+  --accent-wisteria: #6a4796;
+  --accent-wisteria-hover: #583980;
+  --accent-wisteria-ink: #4f3373;
+  --accent-wisteria-soft: #e9dff3;
+  --accent-wisteria-wash: #b594d6;
+  --accent-sakura-wash: #e7a5b5;
+  --accent-hanko: #b83b2e;
+  --accent-hanko-ink: #faf6e9;
+
+  /* Dark Sumi Section (Contact & Footer) */
+  --bg-sumi-dark: #201e1d;
+  --bg-sumi-elevated: #2b2826;
+  --text-on-dark: #f5eedb;
+  --text-on-dark-muted: rgba(245, 238, 219, 0.78);
+  --accent-on-dark: #cbb8e6;
+  --border-on-dark: rgba(250, 246, 233, 0.22);
+
+  /* Typography Stacks */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Modular Type Scale (Major Third 1.25) */
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 1rem;      /* 16px */
+  --text-lg: 1.25rem;     /* 20px */
+  --text-h4: 1.563rem;    /* 25px */
+  --text-h3: 1.953rem;    /* 31px */
+  --text-h2: clamp(2.25rem, 4.5vw, 3.25rem);
+  --text-hero: clamp(3.25rem, 6.2vw, 4.85rem);
+
+  /* 8pt Spacing Scale */
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.5rem;    /* 24px */
+  --space-6: 2rem;      /* 32px */
+  --space-8: 3rem;      /* 48px */
+  --space-10: 4rem;     /* 64px */
+  --space-12: 5.5rem;   /* 88px */
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 9999px;
+  --radius-hanko: 10px 4px 10px 4px;
+
+  /* Tinted Shadows (warm sumi ink hue) */
+  --shadow-card: 0 8px 24px -6px rgba(32, 30, 29, 0.08), 0 2px 6px -1px rgba(32, 30, 29, 0.04);
+  --shadow-elevated: 0 18px 42px -12px rgba(32, 30, 29, 0.14), 0 4px 12px -2px rgba(106, 71, 150, 0.08);
+  --shadow-modal: 0 28px 70px -12px rgba(18, 16, 15, 0.45);
+
+  /* Layout & Motion */
+  --container-max: 1120px;
+  --nav-height: 76px;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+  --duration-reveal: 700ms;
+}
