@@ -1,7 +1,7 @@
 {
-  "name": "portofolio",
+  "name": "portofolio-fika",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -10,7 +10,6 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "aos": "^2.3.4",
     "react": "^19.2.8",
     "react-dom": "^19.2.8"
   },
