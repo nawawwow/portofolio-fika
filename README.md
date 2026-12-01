@@ -1,16 +1,41 @@
-# React + Vite
+# Fika Qoshdina — Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio website for **Fika Qoshdina**, Informatics Engineering graduate specializing in Python, Django, relational database design, and full-stack web applications.
 
-Currently, two official plugins are available:
+## Design Identity
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Built with an **Editorial Washi & Sumi-e Wisteria** visual language:
+- **Canvas & Surfaces:** Warm rice-paper washi (`#F5EEDB`, `#FAF6E9`)
+- **Typography & Ink:** Sumi charcoal (`#201E1D`), pairing `Cormorant Garamond` (editorial display), `Plus Jakarta Sans` (body/UI), and `JetBrains Mono` (catalog metadata)
+- **Accents:** Deep Wisteria (`#6A4796`), Lavender & Sakura watercolor washes, and vermilion *Hankō* seal mark (`#B83B2E`)
 
-## React Compiler
+## Project Structure
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```text
+public/
+  CV_Fika_Qoshdina.pdf   # Downloadable resume
+  favicon.svg            # FQ Hanko seal icon
+  og-cover.png           # 1200x630 Open Graph share preview
+  *.webp / *.jpg / *.jpeg # Optimized portrait, project previews, and certificates
+src/
+  styles/tokens.css      # WCAG 2.2 AA verified CSS custom properties
+  data/portfolioData.js  # Centralized portfolio data synchronized with CV
+  hooks/useRevealOnScroll.js
+  components/            # Modular accessible sections & Sumi-e SVG artwork
+  App.jsx                # Root layout composition
+```
 
-## Expanding the ESLint configuration
+## Local Development
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
+```
+
+## Verification Gates
+
+```bash
+npm run lint
+npm run build
+npm run preview
+```
