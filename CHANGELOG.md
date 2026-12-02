@@ -14,7 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - WCAG 2.2 AA/AAA verified design token architecture (`Editorial Washi` canvas, Sumi charcoal ink, Deep Wisteria, Sakura tint, and dark Sumi contact/footer).
 - Accessible mobile navigation drawer with keyboard `Escape` dismissal, focus restoration, and 44px+ touch targets.
 - Interactive Certifications showcase featuring a 2-column responsive layout, category filter pills (`All`, `Development & Data`, `Cloud & General`), keyboard-accessible front/back flip controls, and a zoom Lightbox modal.
-- Open Graph social preview card (`1200x630`), theme-color metadata, and synchronized CV details including project periods (`Bimbaka`, `Hiwriter`, `FreshWash`), `Joblib` ML recommendation context, and `Time Management` soft skills.
+- Open Graph social preview card (`1200x630`, optimized to ~111 KB) with absolute HTTPS metadata (`og:url`, `og:image`, `og:image:width`, `og:image:height`), theme-color metadata, and synchronized CV details including project periods (`Bimbaka`, `Hiwriter`, `FreshWash`), `Joblib` ML recommendation context, and `Time Management` soft skills.
 - Project documentation and governance specs in `README.md`, `DESIGN.md` (`@google/design.md` specification), and `BRAND.md` (5-part Brand Book).
 
 ### Changed
