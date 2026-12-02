@@ -24,37 +24,37 @@ colors:
   on-dark-accent: "#CBB8E6"
 typography:
   display-hero:
-    fontFamily: "Cormorant Garamond"
+    fontFamily: "Zen Old Mincho"
     fontSize: "76px"
     fontWeight: 600
     lineHeight: 0.96
     letterSpacing: "-0.025em"
   h2:
-    fontFamily: "Cormorant Garamond"
+    fontFamily: "Zen Old Mincho"
     fontSize: "52px"
     fontWeight: 600
     lineHeight: 1.05
     letterSpacing: "-0.02em"
   h3:
-    fontFamily: "Cormorant Garamond"
+    fontFamily: "Zen Old Mincho"
     fontSize: "32px"
     fontWeight: 600
     lineHeight: 1.1
     letterSpacing: "-0.015em"
-  role-italic:
-    fontFamily: "Cormorant Garamond"
+  role-display:
+    fontFamily: "Zen Old Mincho"
     fontSize: "30px"
     fontWeight: 500
-    lineHeight: 1.2
+    lineHeight: 1.25
   body-md:
-    fontFamily: "Plus Jakarta Sans"
+    fontFamily: "Zen Kaku Gothic New"
     fontSize: "16px"
     fontWeight: 400
     lineHeight: 1.65
   label-sm:
-    fontFamily: "Plus Jakarta Sans"
+    fontFamily: "Zen Kaku Gothic New"
     fontSize: "14px"
-    fontWeight: 600
+    fontWeight: 500
     lineHeight: 1.2
   mono-catalog:
     fontFamily: "JetBrains Mono"
@@ -153,7 +153,7 @@ Color allocation follows a strict **60% Washi Canvas / 30% Sumi Ink Structure / 
 - **Warm Washi Paper (`{colors.neutral}`) & Aged Parchment (`{colors.neutral-muted}`)**: Dominant warm rice-paper canvas (`60%`) and muted media wells for project previews, overlaid with a subtle fixed 3.2% fractal paper-grain texture.
 - **Elevated Rice Paper (`{colors.surface}`) & Parchment Hairline (`{colors.outline}`)**: Lifted paper cards (`#FAF6E9`, paired with `{colors.on-surface}`) separated by `1px` warm borders (`#DDD2B8`).
 - **Sumi Charcoal Ink (`{colors.primary}`) & Muted Sumi Ink (`{colors.secondary}`)**: Primary ink for headings, portrait brushwork, and the dark Contact/Footer band (`14.34:1` contrast with `{colors.on-primary}`), paired with `{colors.secondary}` (`6.47:1` on canvas, `6.93:1` on surface, and paired cleanly with `{colors.on-secondary}` where inverted) for prose descriptions.
-- **Deep Wisteria (`{colors.tertiary}`) & Hover (`{colors.tertiary-hover}`)**: Primary interactive brand accent for CTA buttons, active filter pills, keyboard `:focus-visible` outlines, and editorial italic subheadings (`6.14:1` on canvas; `7.11:1` with `{colors.on-tertiary}` `#FFFFFF`).
+- **Deep Wisteria (`{colors.tertiary}`) & Hover (`{colors.tertiary-hover}`)**: Primary interactive brand accent for CTA buttons, active filter pills, keyboard `:focus-visible` outlines, and editorial role subheadings (`6.14:1` on canvas; `7.11:1` with `{colors.on-tertiary}` `#FFFFFF`).
 - **Wisteria Mist (`{colors.wisteria-soft}`) & Wisteria Ink (`{colors.wisteria-ink}`)**: Soft lavender tint for skill/technology pills (`7.94:1` contrast).
 - **Lavender Watercolor (`{colors.wisteria-wash}`) & Sakura Rose Wash (`{colors.sakura-wash}`)**: Purely decorative ambient watercolor washes layered behind the portrait *ensō* stage and vector butterfly wings—never used as bare text backgrounds.
 - **Hankō Vermilion (`{colors.hanko}`)**: Traditional red seal accent reserved strictly for the `FQ` stamp (`{colors.on-hanko}` `#FAF6E9`), availability indicator dot, and catalog index prefixes.
@@ -161,10 +161,10 @@ Color allocation follows a strict **60% Washi Canvas / 30% Sumi Ink Structure / 
 
 ## Typography
 
-A three-voice typographic hierarchy balances calligraphic expression with engineering clarity:
+A three-voice typographic hierarchy pairs traditional Japanese Mincho and Kaku Gothic letterforms with technical monospace metadata:
 
-- **Display & Headings (`{typography.display-hero}`, `{typography.h2}`, `{typography.h3}`, `{typography.role-italic}`)**: **Cormorant Garamond** brings high-contrast stroke terminals reminiscent of a calligraphy brush. Italicized medium weights (`{typography.role-italic}`) differentiate editorial role statements and the closing invitation without shouting.
-- **Body & Interactive UI (`{typography.body-md}`, `{typography.label-sm}`)**: **Plus Jakarta Sans** keeps technical descriptions (`max-width: 65ch`, `line-height: 1.65`) and button labels effortless to scan across desktop and mobile screens.
+- **Display & Headings (`{typography.display-hero}`, `{typography.h2}`, `{typography.h3}`, `{typography.role-display}`)**: **Zen Old Mincho** brings crisp Japanese Mincho stroke contrast reminiscent of a sumi calligraphy brush. Lighter upright medium weights (`{typography.role-display}`) differentiate role statements and closing invitations through tone and scale without synthetic italic slanting.
+- **Body & Interactive UI (`{typography.body-md}`, `{typography.label-sm}`)**: **Zen Kaku Gothic New** keeps technical descriptions (`max-width: 65ch`, `line-height: 1.65`) and button labels clean and balanced across desktop and mobile screens.
 - **Catalog Metadata (`{typography.mono-catalog}`)**: **JetBrains Mono** anchors section eyebrows (`01`–`08`), project date ranges, institution metadata, and technology tags like archival exhibition captions.
 
 ## Layout
@@ -195,7 +195,7 @@ Depth is expressed through gentle paper layering rather than heavy drop shadows:
 - **Editorial Cards (`card-surface`)**: Elevated rice-paper containers with `32px` desktop padding, `1px` parchment hairline border, and gentle hover elevation on interactive project cards.
 - **Wisteria Tags & Filter Pills (`tag-wisteria`, `filter-pill-active`, `filter-pill-idle`)**: Monochrome-clean pill tokens for tech stacks and `44px`-tall interactive filter controls for the Certifications grid.
 - **Accessible Flip & Lightbox Modal**: `FlipCertificate` operates as a semantic `<button>` with `aria-pressed` state, paired with a dedicated `⊕ Zoom View` trigger opening a `role="dialog"` Lightbox supporting front/back switching and `Escape` dismissal with focus restoration.
-- **Sumi Dark Footer (`footer-sumi`)**: Full-bleed dark charcoal closing section anchored by an ambient wisteria/sakura aura, italic closing call-to-action, high-contrast pill links, and watermark `FIKA` display wordmark.
+- **Sumi Dark Footer (`footer-sumi`)**: Full-bleed dark charcoal closing section anchored by an ambient wisteria/sakura aura, display closing call-to-action, high-contrast pill links, and watermark `FIKA` display wordmark.
 
 ## Do's and Don'ts
 
@@ -203,6 +203,7 @@ Depth is expressed through gentle paper layering rather than heavy drop shadows:
 - **Do** preserve strict separation between Hero typography and the portrait *ensō* stage across every viewport (`375px` through `1440px`).
 - **Do** verify every interactive text/background combination maintains WCAG 2.2 AA (`>= 4.5:1` normal text, `>= 3.0:1` UI controls) and `>= 44×44px` touch bounds on mobile.
 - **Do** pair custom SVG *Sumi-e* butterflies and strokes with `@media (prefers-reduced-motion: reduce)` fallbacks.
+- **Don't** apply `font-style: italic` to `Zen Old Mincho` or `Zen Kaku Gothic New` (neither family includes true italic glyphs, causing faux browser slanting).
 - **Don't** place text or corner labels over `{colors.wisteria-wash}` or `{colors.sakura-wash}` watercolor gradients without an opaque high-contrast surface.
 - **Don't** use pure `#000000` black, stark `#FFFFFF` page backgrounds, neon purple glows, or un-tokenized colors.
 - **Don't** use generic AI-slop adjectives, emojis in production UI prose, or fabricated metrics/statistics.

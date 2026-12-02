@@ -6,7 +6,7 @@ Personal portfolio website for **Fika Qoshdina**, Informatics Engineering gradua
 
 Built with an **Editorial Washi & Sumi-e Wisteria** visual language:
 - **Canvas & Surfaces:** Warm rice-paper washi (`#F5EEDB`, `#FAF6E9`)
-- **Typography & Ink:** Sumi charcoal (`#201E1D`), pairing `Cormorant Garamond` (editorial display), `Plus Jakarta Sans` (body/UI), and `JetBrains Mono` (catalog metadata)
+- **Typography & Ink:** Sumi charcoal (`#201E1D`), pairing `Zen Old Mincho` (editorial Mincho display), `Zen Kaku Gothic New` (body/UI), and `JetBrains Mono` (catalog metadata)
 - **Accents:** Deep Wisteria (`#6A4796`), Lavender & Sakura watercolor washes, and vermilion *Hankō* seal mark (`#B83B2E`)
 
 ## Project Structure

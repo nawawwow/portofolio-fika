@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Asymmetric split Hero layout pairing `Cormorant Garamond`, `Plus Jakarta Sans`, and `JetBrains Mono` typography with custom Sumi-e *ensō* brush, watercolor wash, and animated purple Wisteria butterfly SVG artwork.
+- Asymmetric split Hero layout pairing `Zen Old Mincho`, `Zen Kaku Gothic New`, and `JetBrains Mono` typography with custom Sumi-e *ensō* brush, watercolor wash, and animated purple Wisteria butterfly SVG artwork.
 - Vermilion *Hankō* `FQ` seal monogram across the navigation brand lockup, footer, and vector browser favicon.
 - WCAG 2.2 AA/AAA verified design token architecture (`Editorial Washi` canvas, Sumi charcoal ink, Deep Wisteria, Sakura tint, and dark Sumi contact/footer).
 - Accessible mobile navigation drawer with keyboard `Escape` dismissal, focus restoration, and 44px+ touch targets.

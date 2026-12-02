@@ -73,8 +73,8 @@ Software engineering portfolios often fall into two extremes: sterile dark-mode 
 ## Part 3: Visual System (The Eyes)
 
 ### Logo & Seal System
-- **Primary Mark — Hankō Seal (`FQ`):** A `40×40px` (`34×34px` compact) vermilion seal (`#B83B2E`) with asymmetric carved corners (`10px 4px 10px 4px`), subtle inner hairline highlight, and `Cormorant Garamond` bold `FQ` initials (`#FAF6E9`).
-- **Horizontal Header Lockup:** Hankō Seal + `12px` gap + `Fika Qoshdina` in `Cormorant Garamond` SemiBold (`20px`).
+- **Primary Mark — Hankō Seal (`FQ`):** A `40×40px` (`34×34px` compact) vermilion seal (`#B83B2E`) with asymmetric carved corners (`10px 4px 10px 4px`), subtle inner hairline highlight, and `Zen Old Mincho` bold `FQ` initials (`#FAF6E9`).
+- **Horizontal Header Lockup:** Hankō Seal + `12px` gap + `Fika Qoshdina` in `Zen Old Mincho` SemiBold (`20px`).
 - **Browser Favicon:** Simplified vector Hankō seal (`public/favicon.svg`) preserving crisp legibility down to `16×16px`.
 - **Clear Space (`X`-Rule):** Maintain at least `0.25×` seal width (`10px` minimum) of unobstructed canvas around the seal mark.
 - **Prohibited Uses:** Never stretch proportions, apply neon drop shadows, change seal red to saturated magenta/orange, or place dark seal text directly over busy photography.
@@ -96,8 +96,8 @@ Software engineering portfolios often fall into two extremes: sterile dark-mode 
 | **Hankō Vermilion** | `#B83B2E` | `184, 59, 46` | `FQ` seal, index numbers, status dot | `4.90:1` vs Washi / `5.67:1` vs `#FFFFFF` |
 
 ### Typography & Botanical Motifs
-- **Display:** `Cormorant Garamond` (`500`, `600`, `700` + `Italic` accent for roles & section atmosphere).
-- **Body / UI:** `Plus Jakarta Sans` (`400`, `500`, `600`, `700`).
+- **Display:** `Zen Old Mincho` (`500`, `600`, `700` upright Mincho serif — no synthetic italic).
+- **Body / UI:** `Zen Kaku Gothic New` (`400`, `500`, `700`).
 - **Catalog / Tech Meta:** `JetBrains Mono` (`400`, `500`).
 - **Signature Motifs (`src/components/SumiArtworks.jsx`):**
   - `EnsoBrushBackdrop`: Open organic ink-brush circle framing the transparent cutout portrait (`profile.webp`) with delicate ink splatter dots.
