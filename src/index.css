@@ -89,7 +89,7 @@ img {
   border-radius: var(--radius-sm);
   background: var(--accent-wisteria);
   color: #ffffff;
-  font-weight: 600;
+  font-weight: 700;
   font-size: var(--text-sm);
   transition: top var(--duration-fast) ease;
 }

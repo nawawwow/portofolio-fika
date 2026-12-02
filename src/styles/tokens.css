@@ -35,8 +35,8 @@
   --border-on-dark: rgba(250, 246, 233, 0.22);
 
   /* Typography Stacks */
-  --font-display: 'Cormorant Garamond', Georgia, serif;
-  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-display: 'Zen Old Mincho', Georgia, serif;
+  --font-sans: 'Zen Kaku Gothic New', system-ui, -apple-system, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
 
   /* Modular Type Scale (Major Third 1.25) */
