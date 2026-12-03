@@ -9,17 +9,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Asymmetric split Hero layout pairing `Zen Old Mincho`, `Zen Kaku Gothic New`, and `JetBrains Mono` typography with custom Sumi-e *ensō* brush, watercolor wash, and animated purple Wisteria butterfly SVG artwork.
-- Vermilion *Hankō* `FQ` seal monogram across the navigation brand lockup, footer, and vector browser favicon.
-- WCAG 2.2 AA/AAA verified design token architecture (`Editorial Washi` canvas, Sumi charcoal ink, Deep Wisteria, Sakura tint, and dark Sumi contact/footer).
+- Asymmetric split Hero layout pairing `Zen Old Mincho`, `Zen Kaku Gothic New`, and `JetBrains Mono` typography with custom Sumi-e *ensō* brush, sky-blue watercolor wash, and animated Sora blue butterfly SVG artwork.
+- Aizome blue *Hankō* `FQ` seal monogram across the navigation brand lockup, footer, and vector browser favicon.
+- WCAG 2.2 AA/AAA verified design token architecture (`Editorial Washi` canvas, Sumi charcoal ink, Sora Cerulean `#256EB0`, light sky-blue washes `#93C5FD` / `#BAE6FD`, and dark Sumi contact/footer).
 - Accessible mobile navigation drawer with keyboard `Escape` dismissal, focus restoration, and 44px+ touch targets.
 - Interactive Certifications showcase featuring a 2-column responsive layout, category filter pills (`All`, `Development & Data`, `Cloud & General`), keyboard-accessible front/back flip controls, and a zoom Lightbox modal.
-- Open Graph social preview card (`1200x630`, optimized to ~111 KB) with absolute HTTPS metadata (`og:url`, `og:image`, `og:image:width`, `og:image:height`), theme-color metadata, and synchronized CV details including project periods (`Bimbaka`, `Hiwriter`, `FreshWash`), `Joblib` ML recommendation context, and `Time Management` soft skills.
+- Open Graph social preview card (`1200x630`, optimized to ~108 KB) with absolute HTTPS metadata (`og:url`, `og:image`, `og:image:width`, `og:image:height`), theme-color metadata, and synchronized CV details including project periods (`Bimbaka`, `Hiwriter`, `FreshWash`), `Joblib` ML recommendation context, and `Time Management` soft skills.
 - Project documentation and governance specs in `README.md`, `DESIGN.md` (`@google/design.md` specification), and `BRAND.md` (5-part Brand Book).
 
 ### Changed
 
-- Rebranded the entire portfolio from a single-column cream/brown editorial template into a modular **Editorial Washi & Sumi-e Wisteria** React application.
+- Rebranded the entire portfolio from a single-column cream/brown editorial template into a modular **Editorial Washi & Sora Blue** React application.
 - Refactored monolithic application code into centralized portfolio data, reusable UI section components, and custom SVG artwork modules.
 - Replaced the legacy `aos` scroll library with a native `IntersectionObserver` reveal hook supporting `prefers-reduced-motion` and immediate reveal when jumping past sections via anchor navigation.
 - Reordered the Certifications timeline chronologically newest-first (`August 2026` Microsoft Excel Basic placed first).

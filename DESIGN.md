@@ -1,27 +1,27 @@
 ---
 version: "alpha"
-name: "Editorial Washi & Sumi-e Wisteria"
-description: "Warm rice-paper washi broadsheet paired with sumi charcoal ink, wisteria watercolor accents, and a vermilion hanko seal for Fika Qoshdina's portfolio."
+name: "Editorial Washi & Sora Blue"
+description: "Warm rice-paper washi broadsheet paired with sumi charcoal ink, soft sky-blue watercolor washes, and an aizome blue hanko seal for Fika Qoshdina's portfolio."
 colors:
   primary: "#201E1D"
   on-primary: "#F5EEDB"
   secondary: "#5C534E"
   on-secondary: "#FAF6E9"
-  tertiary: "#6A4796"
-  tertiary-hover: "#583980"
+  tertiary: "#256EB0"
+  tertiary-hover: "#1D578F"
   on-tertiary: "#FFFFFF"
-  wisteria-soft: "#E9DFF3"
-  wisteria-ink: "#4F3373"
-  wisteria-wash: "#B594D6"
-  sakura-wash: "#E7A5B5"
-  hanko: "#B83B2E"
+  sora-soft: "#E0F0FD"
+  sora-ink: "#174978"
+  sky-wash: "#93C5FD"
+  mist-wash: "#BAE6FD"
+  hanko: "#1D5F9C"
   on-hanko: "#FAF6E9"
   neutral: "#F5EEDB"
   neutral-muted: "#EFE6D0"
   surface: "#FAF6E9"
   on-surface: "#201E1D"
   outline: "#DDD2B8"
-  on-dark-accent: "#CBB8E6"
+  on-dark-accent: "#9FD2FF"
 typography:
   display-hero:
     fontFamily: "Zen Old Mincho"
@@ -104,9 +104,9 @@ components:
     typography: "{typography.body-md}"
     rounded: "{rounded.lg}"
     padding: "{spacing.xl}"
-  tag-wisteria:
-    backgroundColor: "{colors.wisteria-soft}"
-    textColor: "{colors.wisteria-ink}"
+  tag-sora:
+    backgroundColor: "{colors.sora-soft}"
+    textColor: "{colors.sora-ink}"
     typography: "{typography.mono-catalog}"
     rounded: "{rounded.full}"
     padding: "{spacing.sm}"
@@ -136,28 +136,28 @@ components:
     padding: "{spacing.3xl}"
 ---
 
-# Design System: Editorial Washi & Sumi-e Wisteria
+# Design System: Editorial Washi & Sora Blue
 
 ## Overview
 
-**Editorial Washi & Sumi-e Wisteria** translates the tactile calm of Japanese *suibokuga* ink wash painting and botanical wisteria watercolor over warm aged *washi* parchment into a disciplined, high-contrast software engineering portfolio for **Fika Qoshdina**.
+**Editorial Washi & Sora Blue** translates the tactile calm of Japanese *suibokuga* ink wash painting and soft sky-blue watercolor over warm aged *washi* parchment into a disciplined, high-contrast software engineering portfolio for **Fika Qoshdina**.
 
-Rather than relying on generic tech templates or glowing dark-mode clichés, the visual language behaves like a curated exhibition monograph: generous negative space (*ma*), crisp catalog numbering (`01` through `08`), tapered sumi ink brushwork framing the portrait, and restrained wisteria and vermilion accents that guide attention without obscuring engineering substance.
+Rather than relying on generic tech templates or glowing dark-mode clichés, the visual language behaves like a curated exhibition monograph: generous negative space (*ma*), crisp catalog numbering (`01` through `08`), tapered sumi ink brushwork framing the portrait, and restrained sky-blue and aizome accents that guide attention without obscuring engineering substance.
 
 Implemented CSS source of truth: [tokens.css](file:///c:/Users/ahmad/OneDrive/Projects/Website/Next/portofolio-fika/src/styles/tokens.css) and [App.css](file:///c:/Users/ahmad/OneDrive/Projects/Website/Next/portofolio-fika/src/App.css). Master FigCraft artwork: `fika-washi-rebrand.figcraft`.
 
 ## Colors
 
-Color allocation follows a strict **60% Washi Canvas / 30% Sumi Ink Structure / 10% Wisteria & Hankō Accents** ratio, mathematically verified for WCAG 2.2 Level AA/AAA contrast:
+Color allocation follows a strict **60% Washi Canvas / 30% Sumi Ink Structure / 10% Sora Blue & Hankō Accents** ratio, mathematically verified for WCAG 2.2 Level AA/AAA contrast:
 
 - **Warm Washi Paper (`{colors.neutral}`) & Aged Parchment (`{colors.neutral-muted}`)**: Dominant warm rice-paper canvas (`60%`) and muted media wells for project previews, overlaid with a subtle fixed 3.2% fractal paper-grain texture.
 - **Elevated Rice Paper (`{colors.surface}`) & Parchment Hairline (`{colors.outline}`)**: Lifted paper cards (`#FAF6E9`, paired with `{colors.on-surface}`) separated by `1px` warm borders (`#DDD2B8`).
 - **Sumi Charcoal Ink (`{colors.primary}`) & Muted Sumi Ink (`{colors.secondary}`)**: Primary ink for headings, portrait brushwork, and the dark Contact/Footer band (`14.34:1` contrast with `{colors.on-primary}`), paired with `{colors.secondary}` (`6.47:1` on canvas, `6.93:1` on surface, and paired cleanly with `{colors.on-secondary}` where inverted) for prose descriptions.
-- **Deep Wisteria (`{colors.tertiary}`) & Hover (`{colors.tertiary-hover}`)**: Primary interactive brand accent for CTA buttons, active filter pills, keyboard `:focus-visible` outlines, and editorial role subheadings (`6.14:1` on canvas; `7.11:1` with `{colors.on-tertiary}` `#FFFFFF`).
-- **Wisteria Mist (`{colors.wisteria-soft}`) & Wisteria Ink (`{colors.wisteria-ink}`)**: Soft lavender tint for skill/technology pills (`7.94:1` contrast).
-- **Lavender Watercolor (`{colors.wisteria-wash}`) & Sakura Rose Wash (`{colors.sakura-wash}`)**: Purely decorative ambient watercolor washes layered behind the portrait *ensō* stage and vector butterfly wings—never used as bare text backgrounds.
-- **Hankō Vermilion (`{colors.hanko}`)**: Traditional red seal accent reserved strictly for the `FQ` stamp (`{colors.on-hanko}` `#FAF6E9`), availability indicator dot, and catalog index prefixes.
-- **Soft Lavender Mist (`{colors.on-dark-accent}`)**: High-contrast (`9.12:1`) eyebrow and hover accent exclusively on the `{colors.primary}` dark Sumi footer.
+- **Sora Cerulean (`{colors.tertiary}`) & Hover (`{colors.tertiary-hover}`)**: Primary interactive brand accent for CTA buttons, active filter pills, keyboard `:focus-visible` outlines, and editorial role subheadings (`4.61:1` on canvas; `5.34:1` with `{colors.on-tertiary}` `#FFFFFF`).
+- **Ice Sky Tint (`{colors.sora-soft}`) & Sora Ink (`{colors.sora-ink}`)**: Soft light-blue tint for skill/technology pills (`7.99:1` AAA contrast).
+- **Sky Blue Watercolor (`{colors.sky-wash}`) & Glacial Mist Wash (`{colors.mist-wash}`)**: Purely decorative ambient light-blue watercolor washes layered behind the portrait *ensō* stage and vector butterfly wings—never used as bare text backgrounds.
+- **Aizome Hankō (`{colors.hanko}`)**: Deep sky-aizome stamp accent reserved for the `FQ` seal (`{colors.on-hanko}` `#FAF6E9`, `6.13:1` contrast), availability indicator dot, and catalog index prefixes (`5.72:1` on canvas).
+- **Luminous Sky Mist (`{colors.on-dark-accent}`)**: High-contrast (`10.39:1` AAA) eyebrow and hover accent exclusively on the `{colors.primary}` dark Sumi footer.
 
 ## Typography
 
@@ -179,7 +179,7 @@ A three-voice typographic hierarchy pairs traditional Japanese Mincho and Kaku G
 Depth is expressed through gentle paper layering rather than heavy drop shadows:
 
 - **Tonal Surface Stepping**: Elements step forward softly from `{colors.neutral}` (`#F5EEDB`) to `{colors.surface}` (`#FAF6E9`) bordered by `{colors.outline}` (`1px solid #DDD2B8`).
-- **Warm Ink-Tinted Shadows**: Elevated cards and modals use translucent warm charcoal tint (`rgba(32, 30, 29, 0.08)` resting; `rgba(32, 30, 29, 0.14)` with subtle wisteria lift on hover) rather than cold gray or neon blurs.
+- **Warm Ink-Tinted Shadows**: Elevated cards and modals use translucent warm charcoal tint (`rgba(32, 30, 29, 0.08)` resting; `rgba(32, 30, 29, 0.14)` with subtle sky-blue lift on hover) rather than cold gray or neon blurs.
 - **Portrait Integration**: The subject cutout (`profile.webp`) drops softly into the *ensō* wash with a subtle bottom alpha gradient mask so there is no hard horizontal cutoff.
 
 ## Shapes
@@ -191,11 +191,11 @@ Depth is expressed through gentle paper layering rather than heavy drop shadows:
 ## Components
 
 - **Primary & Secondary Buttons (`button-primary`, `button-primary-hover`, `button-secondary`)**: Minimum `46px` height (`>= 44px` WCAG touch target), pill geometry, subtle `-2px` lift on hover, `0.98` scale press feedback, and `2px` `{colors.tertiary}` `:focus-visible` outline.
-- **Brand Hankō Seal (`hanko-seal`)**: `40×40px` (`34×34px` compact) vermilion block with crisp serif `FQ` monogram and slight hover tilt (`-3deg`).
+- **Brand Hankō Seal (`hanko-seal`)**: `40×40px` (`34×34px` compact) aizome blue block with crisp serif `FQ` monogram and slight hover tilt (`-3deg`).
 - **Editorial Cards (`card-surface`)**: Elevated rice-paper containers with `32px` desktop padding, `1px` parchment hairline border, and gentle hover elevation on interactive project cards.
-- **Wisteria Tags & Filter Pills (`tag-wisteria`, `filter-pill-active`, `filter-pill-idle`)**: Monochrome-clean pill tokens for tech stacks and `44px`-tall interactive filter controls for the Certifications grid.
+- **Sora Blue Tags & Filter Pills (`tag-sora`, `filter-pill-active`, `filter-pill-idle`)**: Monochrome-clean pill tokens for tech stacks and `44px`-tall interactive filter controls for the Certifications grid.
 - **Accessible Flip & Lightbox Modal**: `FlipCertificate` operates as a semantic `<button>` with `aria-pressed` state, paired with a dedicated `⊕ Zoom View` trigger opening a `role="dialog"` Lightbox supporting front/back switching and `Escape` dismissal with focus restoration.
-- **Sumi Dark Footer (`footer-sumi`)**: Full-bleed dark charcoal closing section anchored by an ambient wisteria/sakura aura, display closing call-to-action, high-contrast pill links, and watermark `FIKA` display wordmark.
+- **Sumi Dark Footer (`footer-sumi`)**: Full-bleed dark charcoal closing section anchored by an ambient sky/mist aura, display closing call-to-action, high-contrast pill links, and watermark `FIKA` display wordmark.
 
 ## Do's and Don'ts
 
@@ -204,7 +204,7 @@ Depth is expressed through gentle paper layering rather than heavy drop shadows:
 - **Do** verify every interactive text/background combination maintains WCAG 2.2 AA (`>= 4.5:1` normal text, `>= 3.0:1` UI controls) and `>= 44×44px` touch bounds on mobile.
 - **Do** pair custom SVG *Sumi-e* butterflies and strokes with `@media (prefers-reduced-motion: reduce)` fallbacks.
 - **Don't** apply `font-style: italic` to `Zen Old Mincho` or `Zen Kaku Gothic New` (neither family includes true italic glyphs, causing faux browser slanting).
-- **Don't** place text or corner labels over `{colors.wisteria-wash}` or `{colors.sakura-wash}` watercolor gradients without an opaque high-contrast surface.
-- **Don't** use pure `#000000` black, stark `#FFFFFF` page backgrounds, neon purple glows, or un-tokenized colors.
+- **Don't** place text or corner labels over `{colors.sky-wash}` or `{colors.mist-wash}` watercolor gradients without an opaque high-contrast surface.
+- **Don't** use pure `#000000` black, stark `#FFFFFF` page backgrounds, harsh neon cyan glows, or un-tokenized colors.
 - **Don't** use generic AI-slop adjectives, emojis in production UI prose, or fabricated metrics/statistics.
 - **Don't** suppress `:focus-visible` outlines or trap keyboard focus inside un-dismissible overlays.

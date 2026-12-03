@@ -1,13 +1,13 @@
-# Brand Book: Fika Qoshdina — Editorial Washi & Sumi-e Wisteria
+# Brand Book: Fika Qoshdina — Editorial Washi & Sora Blue
 
-This document establishes the strategic, verbal, visual, and governance foundation for **Fika Qoshdina**'s personal engineering brand (`portofolio-fika`). It aligns personal career positioning with the **Editorial Washi & Sumi-e Wisteria** visual system documented in [DESIGN.md](file:///c:/Users/ahmad/OneDrive/Projects/Website/Next/portofolio-fika/DESIGN.md).
+This document establishes the strategic, verbal, visual, and governance foundation for **Fika Qoshdina**'s personal engineering brand (`portofolio-fika`). It aligns personal career positioning with the **Editorial Washi & Sora Blue** visual system documented in [DESIGN.md](file:///c:/Users/ahmad/OneDrive/Projects/Website/Next/portofolio-fika/DESIGN.md).
 
 ---
 
 ## Part 1: Strategic Platform (The Mind)
 
 ### Brand Story & Positioning Premise
-Software engineering portfolios often fall into two extremes: sterile dark-mode developer templates filled with buzzwords, or purely decorative artistic pages that bury technical rigor. **Fika Qoshdina**'s brand bridges both worlds—pairing disciplined backend engineering, relational database design, and cybersecurity standards analysis with the serene intentionality of Japanese *washi* paper, *sumi-e* ink brushwork, and delicate purple wisteria butterflies.
+Software engineering portfolios often fall into two extremes: sterile dark-mode developer templates filled with buzzwords, or purely decorative artistic pages that bury technical rigor. **Fika Qoshdina**'s brand bridges both worlds—pairing disciplined backend engineering, relational database design, and cybersecurity standards analysis with the serene intentionality of Japanese *washi* paper, *sumi-e* ink brushwork, and delicate sky-blue botanical butterflies.
 
 ### Core DNA
 - **Purpose (Why):** Build structured, dependable web software and educational tools that turn complex workflows—like student math remediation, multi-user publishing, or reservation scheduling—into calm, clear human experiences.
@@ -16,7 +16,7 @@ Software engineering portfolios often fall into two extremes: sterile dark-mode 
 - **Core Behavioral Values:**
   1. **Structure with Warmth:** Reliable relational schemas and clean codebases deserve interfaces that feel human and inviting rather than cold or clinical.
   2. **Evidence Over Hype:** Let shipped repositories, verifiable credentials, real GPA/competition milestones, and clear requirements documentation speak louder than inflated claims.
-  3. **Accessible Craft Over Ornament:** Visual storytelling—*ensō* brushwork, wisteria washes, and interactive flips—must always preserve readability, keyboard navigation, and mobile ergonomics.
+  3. **Accessible Craft Over Ornament:** Visual storytelling—*ensō* brushwork, sky-blue watercolor washes, and interactive flips—must always preserve readability, keyboard navigation, and mobile ergonomics.
 
 ### Onliness Statement (Neumeier Framework)
 > **Fika Qoshdina** is an **Informatics Engineering graduate and full-stack Django developer** who pairs **relational Python/SQL backend discipline, applied machine learning, and public-sector cybersecurity standards analysis** with **human-centered UX craft** for **engineering teams and product collaborators** seeking thoughtful, well-documented web applications.
@@ -73,11 +73,11 @@ Software engineering portfolios often fall into two extremes: sterile dark-mode 
 ## Part 3: Visual System (The Eyes)
 
 ### Logo & Seal System
-- **Primary Mark — Hankō Seal (`FQ`):** A `40×40px` (`34×34px` compact) vermilion seal (`#B83B2E`) with asymmetric carved corners (`10px 4px 10px 4px`), subtle inner hairline highlight, and `Zen Old Mincho` bold `FQ` initials (`#FAF6E9`).
+- **Primary Mark — Hankō Seal (`FQ`):** A `40×40px` (`34×34px` compact) aizome blue seal (`#1D5F9C`) with asymmetric carved corners (`10px 4px 10px 4px`), subtle inner hairline highlight, and `Zen Old Mincho` bold `FQ` initials (`#FAF6E9`).
 - **Horizontal Header Lockup:** Hankō Seal + `12px` gap + `Fika Qoshdina` in `Zen Old Mincho` SemiBold (`20px`).
 - **Browser Favicon:** Simplified vector Hankō seal (`public/favicon.svg`) preserving crisp legibility down to `16×16px`.
 - **Clear Space (`X`-Rule):** Maintain at least `0.25×` seal width (`10px` minimum) of unobstructed canvas around the seal mark.
-- **Prohibited Uses:** Never stretch proportions, apply neon drop shadows, change seal red to saturated magenta/orange, or place dark seal text directly over busy photography.
+- **Prohibited Uses:** Never stretch proportions, apply neon drop shadows, shift the stamp to harsh neon cyan, or place dark seal text directly over busy photography.
 
 ### Color System (WCAG 2.2 AA/AAA Verified)
 
@@ -89,11 +89,11 @@ Software engineering portfolios often fall into two extremes: sterile dark-mode 
 | **Sumi Charcoal Ink** | `#201E1D` | `32, 30, 29` | Primary ink, brushwork, dark footer | `14.34:1` vs `#F5EEDB` (**AAA**) |
 | **Muted Sumi Ink** | `#5C534E` | `92, 83, 78` | Body prose, metadata, nav links | `6.47:1` vs `#F5EEDB` (**AA**) |
 | **Parchment Line** | `#DDD2B8` | `221, 210, 184` | Hairline `1px` borders & dividers | Structural line |
-| **Deep Wisteria** | `#6A4796` | `106, 71, 150` | Primary CTA, active filter, focus ring | `6.14:1` vs Washi / `7.11:1` vs `#FFFFFF` |
-| **Wisteria Mist** | `#E9DFF3` | `233, 223, 243` | Tech tag pill fill (`#4F3373` text) | `7.94:1` (**AAA**) |
-| **Lavender Wash** | `#B594D6` | `181, 148, 214` | Decorative portrait wash & wings | Decorative only |
-| **Sakura Rose Wash** | `#E7A5B5` | `231, 165, 181` | Decorative secondary wash & lower wings | Decorative only |
-| **Hankō Vermilion** | `#B83B2E` | `184, 59, 46` | `FQ` seal, index numbers, status dot | `4.90:1` vs Washi / `5.67:1` vs `#FFFFFF` |
+| **Sora Cerulean** | `#256EB0` | `37, 110, 176` | Primary CTA, active filter, focus ring | `4.61:1` vs Washi / `5.34:1` vs `#FFFFFF` |
+| **Ice Sky Tint** | `#E0F0FD` | `224, 240, 253` | Tech tag pill fill (`#174978` text) | `7.99:1` (**AAA**) |
+| **Sky Blue Wash** | `#93C5FD` | `147, 197, 253` | Decorative portrait wash & wings | Decorative only |
+| **Glacial Mist Wash** | `#BAE6FD` | `186, 230, 253` | Decorative secondary wash & lower wings | Decorative only |
+| **Aizome Hankō** | `#1D5F9C` | `29, 95, 156` | `FQ` seal, index numbers, status dot | `5.72:1` vs Washi / `6.13:1` vs `#FAF6E9` |
 
 ### Typography & Botanical Motifs
 - **Display:** `Zen Old Mincho` (`500`, `600`, `700` upright Mincho serif — no synthetic italic).
@@ -101,7 +101,7 @@ Software engineering portfolios often fall into two extremes: sterile dark-mode 
 - **Catalog / Tech Meta:** `JetBrains Mono` (`400`, `500`).
 - **Signature Motifs (`src/components/SumiArtworks.jsx`):**
   - `EnsoBrushBackdrop`: Open organic ink-brush circle framing the transparent cutout portrait (`profile.webp`) with delicate ink splatter dots.
-  - `WisteriaButterfly`: Layered SVG butterfly pairing lavender/sakura wings with crisp sumi ink outlines and gentle float animation (`prefers-reduced-motion` compliant).
+  - `SoraButterfly`: Layered SVG butterfly pairing sky-blue and ice-mist wings with crisp sumi ink outlines and gentle float animation (`prefers-reduced-motion` compliant).
   - `SumiDivider`: Section separator pairing fading parchment rules with a minimalist two-wing botanical mark.
 
 ---
@@ -126,7 +126,7 @@ Software engineering portfolios often fall into two extremes: sterile dark-mode 
 - Synchronize any new CV update (`CV_Fika_Qoshdina.pdf`) with `src/data/portfolioData.js` and `CHANGELOG.md` in the same change set.
 
 ### When to Restrain vs. Expand Tokens
-- **Restrain:** Reuse existing `--bg-washi*`, `--ink-*`, `--accent-wisteria*`, and `--accent-hanko` tokens for new sections or cards; never introduce one-off hex colors in JSX inline styles.
+- **Restrain:** Reuse existing `--bg-washi*`, `--ink-*`, `--accent-sora*`, and `--accent-hanko` tokens for new sections or cards; never introduce one-off hex colors in JSX inline styles.
 - **Expand:** Only add new semantic tokens in `src/styles/tokens.css` and `DESIGN.md` simultaneously, verifying contrast with `audit_ui_ux.py` and `audit_design_md.py`.
 
 ### Pre-Release Self-Audit Gate

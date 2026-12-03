@@ -4,10 +4,10 @@ Personal portfolio website for **Fika Qoshdina**, Informatics Engineering gradua
 
 ## Design Identity
 
-Built with an **Editorial Washi & Sumi-e Wisteria** visual language:
+Built with an **Editorial Washi & Sora Blue** visual language:
 - **Canvas & Surfaces:** Warm rice-paper washi (`#F5EEDB`, `#FAF6E9`)
 - **Typography & Ink:** Sumi charcoal (`#201E1D`), pairing `Zen Old Mincho` (editorial Mincho display), `Zen Kaku Gothic New` (body/UI), and `JetBrains Mono` (catalog metadata)
-- **Accents:** Deep Wisteria (`#6A4796`), Lavender & Sakura watercolor washes, and vermilion *Hankō* seal mark (`#B83B2E`)
+- **Accents:** Sora Cerulean (`#256EB0`), Sky & Mist light-blue watercolor washes (`#93C5FD`, `#BAE6FD`), and Aizome blue *Hankō* seal mark (`#1D5F9C`)
 
 ## Project Structure
 
