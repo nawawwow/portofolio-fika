@@ -1,5 +1,5 @@
 /* ==========================================================================
-   DESIGN TOKENS — EDITORIAL WASHI & SUMI-E WISTERIA
+   DESIGN TOKENS — EDITORIAL WASHI & SORA BLUE
    WCAG 2.2 AA/AAA verified contrast system (60% Washi / 30% Sumi / 10% Accent)
    ========================================================================== */
 
@@ -16,14 +16,14 @@
   --border-washi: #ddd2b8;
   --border-ink-subtle: rgba(32, 30, 29, 0.14);
 
-  /* Brand Accents — Wisteria, Sakura & Hanko Seal (10%) */
-  --accent-wisteria: #6a4796;
-  --accent-wisteria-hover: #583980;
-  --accent-wisteria-ink: #4f3373;
-  --accent-wisteria-soft: #e9dff3;
-  --accent-wisteria-wash: #b594d6;
-  --accent-sakura-wash: #e7a5b5;
-  --accent-hanko: #b83b2e;
+  /* Brand Accents — Sora Sky Blue, Mist Wash & Aizome Hanko Seal (10%) */
+  --accent-sora: #256eb0;
+  --accent-sora-hover: #1d578f;
+  --accent-sora-ink: #174978;
+  --accent-sora-soft: #e0f0fd;
+  --accent-sky-wash: #93c5fd;
+  --accent-mist-wash: #bae6fd;
+  --accent-hanko: #1d5f9c;
   --accent-hanko-ink: #faf6e9;
 
   /* Dark Sumi Section (Contact & Footer) */
@@ -31,7 +31,7 @@
   --bg-sumi-elevated: #2b2826;
   --text-on-dark: #f5eedb;
   --text-on-dark-muted: rgba(245, 238, 219, 0.78);
-  --accent-on-dark: #cbb8e6;
+  --accent-on-dark: #9fd2ff;
   --border-on-dark: rgba(250, 246, 233, 0.22);
 
   /* Typography Stacks */
@@ -69,7 +69,7 @@
 
   /* Tinted Shadows (warm sumi ink hue) */
   --shadow-card: 0 8px 24px -6px rgba(32, 30, 29, 0.08), 0 2px 6px -1px rgba(32, 30, 29, 0.04);
-  --shadow-elevated: 0 18px 42px -12px rgba(32, 30, 29, 0.14), 0 4px 12px -2px rgba(106, 71, 150, 0.08);
+  --shadow-elevated: 0 18px 42px -12px rgba(32, 30, 29, 0.14), 0 4px 12px -2px rgba(37, 110, 176, 0.1);
   --shadow-modal: 0 28px 70px -12px rgba(18, 16, 15, 0.45);
 
   /* Layout & Motion */

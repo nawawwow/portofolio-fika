@@ -1,5 +1,5 @@
 import { PROFILE } from '../data/portfolioData';
-import { EnsoBrushBackdrop, WisteriaButterfly } from './SumiArtworks';
+import { EnsoBrushBackdrop, SoraButterfly } from './SumiArtworks';
 
 export function Hero() {
   return (
@@ -28,8 +28,8 @@ export function Hero() {
         </div>
 
         <div className="hero-stage">
-          <div className="hero-wash-wisteria" aria-hidden="true" />
-          <div className="hero-wash-sakura" aria-hidden="true" />
+          <div className="hero-wash-sky" aria-hidden="true" />
+          <div className="hero-wash-mist" aria-hidden="true" />
           <EnsoBrushBackdrop className="hero-enso-svg" />
 
           <div className="hero-portrait-wrap">
@@ -43,8 +43,8 @@ export function Hero() {
             />
           </div>
 
-          <WisteriaButterfly className="butterfly-float butterfly-float--top" />
-          <WisteriaButterfly className="butterfly-float butterfly-float--bottom" />
+          <SoraButterfly className="butterfly-float butterfly-float--top" />
+          <SoraButterfly className="butterfly-float butterfly-float--bottom" />
         </div>
       </div>
     </header>

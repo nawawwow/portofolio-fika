@@ -75,7 +75,7 @@ img {
 }
 
 :focus-visible {
-  outline: 2px solid var(--accent-wisteria);
+  outline: 2px solid var(--accent-sora);
   outline-offset: 3px;
 }
 
@@ -87,7 +87,7 @@ img {
   z-index: 1200;
   padding: var(--space-3) var(--space-4);
   border-radius: var(--radius-sm);
-  background: var(--accent-wisteria);
+  background: var(--accent-sora);
   color: #ffffff;
   font-weight: 700;
   font-size: var(--text-sm);
@@ -128,7 +128,7 @@ img {
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--accent-wisteria);
+  background: var(--accent-sora);
 }
 
 @media (prefers-reduced-motion: reduce) {

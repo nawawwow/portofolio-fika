@@ -1,5 +1,5 @@
 import { CONTACT, PROFILE } from '../data/portfolioData';
-import { HankoSeal, WisteriaButterfly } from './SumiArtworks';
+import { HankoSeal, SoraButterfly } from './SumiArtworks';
 
 export function ContactFooter() {
   return (
@@ -35,7 +35,7 @@ export function ContactFooter() {
           <span>© 2026 {PROFILE.name}</span>
           <span className="footer-meta-right">
             <span>Built with React & Editorial Washi Craft</span>
-            <WisteriaButterfly variant="light" className="footer-butterfly" />
+            <SoraButterfly variant="light" className="footer-butterfly" />
             <HankoSeal label={PROFILE.monogram} size="sm" />
           </span>
         </div>

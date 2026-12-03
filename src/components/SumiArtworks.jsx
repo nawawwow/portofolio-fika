@@ -1,5 +1,5 @@
 /**
- * Decorative Sumi-e ink strokes, Wisteria butterflies, and Hanko seal components.
+ * Decorative Sumi-e ink strokes, Sora sky-blue butterflies, and Hanko seal components.
  */
 
 export function HankoSeal({ label = 'FQ', size = 'md' }) {
@@ -47,15 +47,17 @@ export function EnsoBrushBackdrop({ className = '' }) {
       {/* Delicate ink droplets */}
       <circle cx="386" cy="142" r="4.5" fill="#201E1D" fillOpacity="0.72" />
       <circle cx="399" cy="128" r="2.2" fill="#201E1D" fillOpacity="0.55" />
-      <circle cx="70" cy="340" r="3.5" fill="#6A4796" fillOpacity="0.45" />
+      <circle cx="70" cy="340" r="3.5" fill="#256EB0" fillOpacity="0.5" />
       <circle cx="56" cy="356" r="2" fill="#201E1D" fillOpacity="0.4" />
     </svg>
   );
 }
 
-export function WisteriaButterfly({ className = '', variant = 'primary' }) {
-  const upperFill = variant === 'light' ? '#CBB8E6' : '#9E78C3';
-  const lowerFill = variant === 'light' ? '#E7A5B5' : '#D994A6';
+export function SoraButterfly({ className = '', variant = 'primary' }) {
+  const upperLeftFill = variant === 'light' ? '#9FD2FF' : '#7DBCF7';
+  const upperRightFill = variant === 'light' ? '#BFE2FF' : '#93C5FD';
+  const lowerLeftFill = variant === 'light' ? '#D6ECFF' : '#A5D8FF';
+  const lowerRightFill = variant === 'light' ? '#BAE6FD' : '#BAE6FD';
   const strokeColor = variant === 'light' ? '#FAF6E9' : '#201E1D';
 
   return (
@@ -68,8 +70,8 @@ export function WisteriaButterfly({ className = '', variant = 'primary' }) {
       {/* Left upper wing */}
       <path
         d="M38 35 C27 10, 4 6, 6 24 C8 34, 22 39, 38 36 Z"
-        fill={upperFill}
-        fillOpacity="0.82"
+        fill={upperLeftFill}
+        fillOpacity="0.86"
         stroke={strokeColor}
         strokeWidth="1.6"
         strokeLinejoin="round"
@@ -77,8 +79,8 @@ export function WisteriaButterfly({ className = '', variant = 'primary' }) {
       {/* Right upper wing */}
       <path
         d="M42 35 C53 10, 76 6, 74 24 C72 34, 58 39, 42 36 Z"
-        fill="#B594D6"
-        fillOpacity="0.82"
+        fill={upperRightFill}
+        fillOpacity="0.86"
         stroke={strokeColor}
         strokeWidth="1.6"
         strokeLinejoin="round"
@@ -86,8 +88,8 @@ export function WisteriaButterfly({ className = '', variant = 'primary' }) {
       {/* Left lower wing */}
       <path
         d="M38 38 C24 41, 12 52, 20 60 C27 64, 35 52, 39 39 Z"
-        fill="#CBB8E6"
-        fillOpacity="0.78"
+        fill={lowerLeftFill}
+        fillOpacity="0.82"
         stroke={strokeColor}
         strokeWidth="1.4"
         strokeLinejoin="round"
@@ -95,8 +97,8 @@ export function WisteriaButterfly({ className = '', variant = 'primary' }) {
       {/* Right lower wing */}
       <path
         d="M42 38 C56 41, 68 52, 60 60 C53 64, 45 52, 41 39 Z"
-        fill={lowerFill}
-        fillOpacity="0.72"
+        fill={lowerRightFill}
+        fillOpacity="0.82"
         stroke={strokeColor}
         strokeWidth="1.4"
         strokeLinejoin="round"
@@ -128,15 +130,15 @@ export function SumiDivider() {
       <svg width="26" height="18" viewBox="0 0 26 18" fill="none">
         <path
           d="M13 9 C8 3, 2 3, 3 9 C4 13, 9 13, 13 9 Z"
-          fill="#B594D6"
-          fillOpacity="0.65"
+          fill="#93C5FD"
+          fillOpacity="0.72"
           stroke="#201E1D"
           strokeWidth="1"
         />
         <path
           d="M13 9 C18 3, 24 3, 23 9 C22 13, 17 13, 13 9 Z"
-          fill="#E7A5B5"
-          fillOpacity="0.65"
+          fill="#BAE6FD"
+          fillOpacity="0.72"
           stroke="#201E1D"
           strokeWidth="1"
         />
